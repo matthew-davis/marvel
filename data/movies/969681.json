@@ -17,7 +17,7 @@
       "name": "Tom Holland",
       "character": "Peter Parker / Spider-Man",
       "order": 0,
-      "profile_path": "/xKBAaPIa1c7tzZD3Y0MhBLv4hPE.jpg"
+      "profile_path": "/tH8bNDcjiS399DlcnC5oubxNh23.jpg"
     },
     {
       "id": 1590797,
@@ -66,7 +66,7 @@
       "name": "Florence Pugh",
       "character": "Yelena Belova / Black Widow",
       "order": 7,
-      "profile_path": "/1QfiLnofJFlOJOLCWaxyDpIN03v.jpg"
+      "profile_path": "/2URrZb95t3kY6pLroKny3Enmabp.jpg"
     },
     {
       "id": 59693,
@@ -467,7 +467,7 @@
       "name": "Sarah Halley Finn",
       "job": "Casting",
       "department": "Production",
-      "profile_path": "/9lCQLrpLuOQKZG5vIL9wqsvRnNj.jpg"
+      "profile_path": "/66jHgjBqbjkjWwZEPbAs6k6yMGb.jpg"
     },
     {
       "id": 7625,
@@ -2708,14 +2708,7 @@
       "job": "Visual Development",
       "department": "Visual Effects",
       "profile_path": "/cDfao2DmBHqvjysYZxuO5q6U0Pm.jpg"
-    },
-    {
-      "id": 1658190,
-      "name": "Justin Kuritzkes",
-      "job": "Other",
-      "department": "Writing",
-      "profile_path": "/NZBgA6h1wrVcTiUuoSuauXhBeP.jpg"
     }
   ],
-  "fetched_at": "2026-11-09T14:52:22.771Z"
+  "fetched_at": "2026-11-16T14:28:37.720Z"
 }

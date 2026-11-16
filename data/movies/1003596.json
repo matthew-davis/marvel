@@ -3,7 +3,7 @@
   "title": "Avengers: Doomsday",
   "year": 2026,
   "release_date": "2026-12-16",
-  "poster_path": "/9jlZ59UALLLOE279HMT19rP9XQs.jpg",
+  "poster_path": "/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
   "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
   "runtime": 165,
   "genres": [
@@ -38,7 +38,7 @@
       "name": "Pedro Pascal",
       "character": "Reed Richards / Mister Fantastic",
       "order": 3,
-      "profile_path": "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+      "profile_path": "/cuhkTL3MezjArl80MnYl6QJQ4PQ.jpg"
     },
     {
       "id": 22226,
@@ -59,7 +59,7 @@
       "name": "Florence Pugh",
       "character": "Yelena Belova",
       "order": 6,
-      "profile_path": "/1QfiLnofJFlOJOLCWaxyDpIN03v.jpg"
+      "profile_path": "/2URrZb95t3kY6pLroKny3Enmabp.jpg"
     },
     {
       "id": 556356,
@@ -241,28 +241,42 @@
       "name": "Wesley Holloway",
       "character": "",
       "order": 32,
-      "profile_path": "/3PcwUCcn7B3PKgwDhJwzYiiVAUX.jpg"
+      "profile_path": "/sdkkeEeT5ZEQ3wvKXFFG49vBzr9.jpg"
     },
     {
       "id": 3613218,
       "name": "India Rose Hemsworth",
       "character": "Gorr's Daughter",
       "order": 33,
-      "profile_path": null
+      "profile_path": "/qSYFewFPjVv8okf5MXa0oXcg2rM.jpg"
     },
     {
       "id": 3844059,
       "name": "Matilda Firth",
       "character": "",
       "order": 34,
-      "profile_path": "/jmNWhQKAWy0uzGus4BpbKkQjWZ9.jpg"
+      "profile_path": "/3ffEebFsJ07hIMuiXsFd1l7ZDlU.jpg"
     },
     {
       "id": 7152,
       "name": "Sandra Hüller",
       "character": "",
       "order": 35,
-      "profile_path": "/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg"
+      "profile_path": "/eytKTAVD9fP8kklbW4dMilbceig.jpg"
+    },
+    {
+      "id": 550843,
+      "name": "Elizabeth Olsen",
+      "character": "Wanda Maximoff / Scarlet Witch",
+      "order": 36,
+      "profile_path": "/vXz0E5lQKZS1RnlmcHSGbdR0CzG.jpg"
+    },
+    {
+      "id": 103,
+      "name": "Mark Ruffalo",
+      "character": "Bruce Banner / Hulk",
+      "order": 37,
+      "profile_path": "/5GilHMOt5PAQh6rlUKZzGmaKEI7.jpg"
     }
   ],
   "crew": [
@@ -278,7 +292,7 @@
       "name": "Sarah Halley Finn",
       "job": "Casting",
       "department": "Production",
-      "profile_path": "/9lCQLrpLuOQKZG5vIL9wqsvRnNj.jpg"
+      "profile_path": "/66jHgjBqbjkjWwZEPbAs6k6yMGb.jpg"
     },
     {
       "id": 19272,
@@ -309,18 +323,18 @@
       "profile_path": "/xbINBnWn28YygYWUJ1aSAw0xPRv.jpg"
     },
     {
-      "id": 7624,
-      "name": "Stan Lee",
-      "job": "Characters",
-      "department": "Writing",
-      "profile_path": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg"
-    },
-    {
       "id": 18866,
       "name": "Jack Kirby",
       "job": "Characters",
       "department": "Writing",
       "profile_path": "/kgqgjPD0yzObJ5n3qj4fBuhw3IJ.jpg"
+    },
+    {
+      "id": 7624,
+      "name": "Stan Lee",
+      "job": "Characters",
+      "department": "Writing",
+      "profile_path": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg"
     },
     {
       "id": 24192,
@@ -442,5 +456,5 @@
       "profile_path": "/tq1cbZWf6DhUYAA3dNkeFEtgmQx.jpg"
     }
   ],
-  "fetched_at": "2026-11-09T14:52:22.636Z"
+  "fetched_at": "2026-11-16T14:28:37.599Z"
 }

@@ -109,7 +109,7 @@
       "name": "Amandla Stenberg",
       "character": "Margo Kess (voice)",
       "order": 13,
-      "profile_path": "/1Kv2sVVUkNSXyvmma8RBAX0CNGA.jpg"
+      "profile_path": "/r6aPdJnGV2ZZkg6G55WOCicR39f.jpg"
     },
     {
       "id": 932967,
@@ -170,6 +170,13 @@
       "profile_path": "/cZ526e4oPN1i44Q0BxYW8nOtrzR.jpg"
     },
     {
+      "id": 155267,
+      "name": "Christopher Miller",
+      "job": "Producer",
+      "department": "Production",
+      "profile_path": "/dr2yCgYtmNmO5vzjk9KNbjTpbzO.jpg"
+    },
+    {
       "id": 107446,
       "name": "Phil Lord",
       "job": "Producer",
@@ -182,13 +189,6 @@
       "job": "Producer",
       "department": "Production",
       "profile_path": "/cxmqw0anGfxC7RwUNQj3EwhX9pP.jpg"
-    },
-    {
-      "id": 155267,
-      "name": "Christopher Miller",
-      "job": "Producer",
-      "department": "Production",
-      "profile_path": "/dr2yCgYtmNmO5vzjk9KNbjTpbzO.jpg"
     },
     {
       "id": 582922,
@@ -436,5 +436,5 @@
       "profile_path": null
     }
   ],
-  "fetched_at": "2026-11-09T14:52:22.906Z"
+  "fetched_at": "2026-11-16T14:28:37.827Z"
 }

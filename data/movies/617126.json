@@ -17,7 +17,7 @@
       "name": "Pedro Pascal",
       "character": "Reed Richards / Mister Fantastic",
       "order": 0,
-      "profile_path": "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+      "profile_path": "/cuhkTL3MezjArl80MnYl6QJQ4PQ.jpg"
     },
     {
       "id": 556356,
@@ -52,7 +52,7 @@
       "name": "Julia Garner",
       "character": "Shalla-Bal / Silver Surfer",
       "order": 5,
-      "profile_path": "/2JHzTzO6G9ELyOBpDv3otAFzWlG.jpg"
+      "profile_path": "/ud1RXbvW70J89iqeic7no8olxvb.jpg"
     },
     {
       "id": 1294982,
@@ -451,7 +451,7 @@
       "name": "Sarah Mardel",
       "character": "H.E.R.B.I.E. Puppeteer",
       "order": 62,
-      "profile_path": null
+      "profile_path": "/l13bsRdA8mtvZ5NUFOS7gY9GMGs.jpg"
     },
     {
       "id": 2194506,
@@ -614,14 +614,7 @@
       "name": "Sarah Halley Finn",
       "job": "Casting",
       "department": "Production",
-      "profile_path": "/9lCQLrpLuOQKZG5vIL9wqsvRnNj.jpg"
-    },
-    {
-      "id": 18866,
-      "name": "Jack Kirby",
-      "job": "Characters",
-      "department": "Writing",
-      "profile_path": "/kgqgjPD0yzObJ5n3qj4fBuhw3IJ.jpg"
+      "profile_path": "/66jHgjBqbjkjWwZEPbAs6k6yMGb.jpg"
     },
     {
       "id": 7624,
@@ -629,6 +622,13 @@
       "job": "Characters",
       "department": "Writing",
       "profile_path": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg"
+    },
+    {
+      "id": 18866,
+      "name": "Jack Kirby",
+      "job": "Characters",
+      "department": "Writing",
+      "profile_path": "/kgqgjPD0yzObJ5n3qj4fBuhw3IJ.jpg"
     },
     {
       "id": 5335,
@@ -2962,7 +2962,7 @@
       "profile_path": null
     },
     {
-      "id": 2018083,
+      "id": 1419610,
       "name": "Rosie Lack",
       "job": "Costume Assistant",
       "department": "Costume & Make-Up",
@@ -5186,14 +5186,7 @@
       "job": "VFX Artist",
       "department": "Visual Effects",
       "profile_path": null
-    },
-    {
-      "id": 1914642,
-      "name": "Joshua Methven",
-      "job": "Visual Effects",
-      "department": "Visual Effects",
-      "profile_path": null
     }
   ],
-  "fetched_at": "2026-11-09T14:52:22.503Z"
+  "fetched_at": "2026-11-16T14:28:37.490Z"
 }
