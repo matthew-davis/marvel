@@ -17,14 +17,14 @@
       "name": "Tom Holland",
       "character": "Peter Parker / Spider-Man",
       "order": 0,
-      "profile_path": "/tH8bNDcjiS399DlcnC5oubxNh23.jpg"
+      "profile_path": "/xKBAaPIa1c7tzZD3Y0MhBLv4hPE.jpg"
     },
     {
       "id": 1590797,
       "name": "Sadie Sink",
       "character": "Jean Grey",
       "order": 1,
-      "profile_path": "/92FddzBfK50XOUbtwjqHPraoGHy.jpg"
+      "profile_path": "/m9OyHAyOx56Pm3JruEBqh4p9XeX.jpg"
     },
     {
       "id": 2028037,
@@ -66,7 +66,7 @@
       "name": "Florence Pugh",
       "character": "Yelena Belova / Black Widow",
       "order": 7,
-      "profile_path": "/2URrZb95t3kY6pLroKny3Enmabp.jpg"
+      "profile_path": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
     },
     {
       "id": 59693,
@@ -439,7 +439,7 @@
       "name": "Amy Pascal",
       "job": "Producer",
       "department": "Production",
-      "profile_path": "/cZ526e4oPN1i44Q0BxYW8nOtrzR.jpg"
+      "profile_path": "/texxoBV4naFHyuSii6jyxlfuEvK.jpg"
     },
     {
       "id": 57027,
@@ -698,7 +698,7 @@
       "name": "Rachel O'Connor",
       "job": "Producer",
       "department": "Production",
-      "profile_path": "/taEGG3mcohxFHYwuGlS5Tc2zaef.jpg"
+      "profile_path": null
     },
     {
       "id": 66552,
@@ -2710,5 +2710,5 @@
       "profile_path": "/cDfao2DmBHqvjysYZxuO5q6U0Pm.jpg"
     }
   ],
-  "fetched_at": "2026-11-16T14:28:37.720Z"
+  "fetched_at": "2026-11-23T17:01:39.229Z"
 }

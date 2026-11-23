@@ -25,7 +25,7 @@
       "name": "Hailee Steinfeld",
       "character": "Gwen Stacy (voice)",
       "order": 1,
-      "profile_path": "/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
+      "profile_path": "/fItdOWdrHNRGGRRD9NFQWtO5L1t.jpg"
     },
     {
       "id": 25072,
@@ -167,14 +167,7 @@
       "name": "Amy Pascal",
       "job": "Producer",
       "department": "Production",
-      "profile_path": "/cZ526e4oPN1i44Q0BxYW8nOtrzR.jpg"
-    },
-    {
-      "id": 155267,
-      "name": "Christopher Miller",
-      "job": "Producer",
-      "department": "Production",
-      "profile_path": "/dr2yCgYtmNmO5vzjk9KNbjTpbzO.jpg"
+      "profile_path": "/texxoBV4naFHyuSii6jyxlfuEvK.jpg"
     },
     {
       "id": 107446,
@@ -189,6 +182,13 @@
       "job": "Producer",
       "department": "Production",
       "profile_path": "/cxmqw0anGfxC7RwUNQj3EwhX9pP.jpg"
+    },
+    {
+      "id": 155267,
+      "name": "Christopher Miller",
+      "job": "Producer",
+      "department": "Production",
+      "profile_path": "/dr2yCgYtmNmO5vzjk9KNbjTpbzO.jpg"
     },
     {
       "id": 582922,
@@ -436,5 +436,5 @@
       "profile_path": null
     }
   ],
-  "fetched_at": "2026-11-16T14:28:37.827Z"
+  "fetched_at": "2026-11-23T17:01:39.328Z"
 }
