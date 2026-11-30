@@ -3,9 +3,9 @@
   "title": "Avengers: Doomsday",
   "year": 2026,
   "release_date": "2026-12-16",
-  "poster_path": "/tTMmREfhVd51CCg7GN73wL8cIoT.jpg",
+  "poster_path": "/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
   "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-  "runtime": 165,
+  "runtime": 151,
   "genres": [
     "Science Fiction",
     "Action",
@@ -101,7 +101,7 @@
       "name": "Hayley Atwell",
       "character": "Peggy Carter",
       "order": 12,
-      "profile_path": "/x57wXHexIjD2ywly9cRA4rov7cu.jpg"
+      "profile_path": "/nFgUcsA4j2NnMRLLtOLPahSXtPo.jpg"
     },
     {
       "id": 91606,
@@ -234,28 +234,28 @@
       "name": "Patrick Stewart",
       "character": "Professor Charles Xavier",
       "order": 31,
-      "profile_path": "/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg"
+      "profile_path": "/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg"
     },
     {
       "id": 3503959,
       "name": "Wesley Holloway",
       "character": "",
       "order": 32,
-      "profile_path": "/sdkkeEeT5ZEQ3wvKXFFG49vBzr9.jpg"
+      "profile_path": "/3PcwUCcn7B3PKgwDhJwzYiiVAUX.jpg"
     },
     {
       "id": 3613218,
       "name": "India Rose Hemsworth",
       "character": "Gorr's Daughter",
       "order": 33,
-      "profile_path": "/qSYFewFPjVv8okf5MXa0oXcg2rM.jpg"
+      "profile_path": null
     },
     {
       "id": 3844059,
       "name": "Matilda Firth",
       "character": "",
       "order": 34,
-      "profile_path": "/3ffEebFsJ07hIMuiXsFd1l7ZDlU.jpg"
+      "profile_path": "/jmNWhQKAWy0uzGus4BpbKkQjWZ9.jpg"
     },
     {
       "id": 7152,
@@ -272,11 +272,11 @@
       "profile_path": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
     },
     {
-      "id": 89599,
-      "name": "Eric Bauza",
-      "character": "The sentinels (voice)",
+      "id": 6701785,
+      "name": "Pacino Khan",
+      "character": "",
       "order": 37,
-      "profile_path": "/lQl3CAkX5mY49bJUCGozO3wE6u1.jpg"
+      "profile_path": "/89pYMLdCDKJv51N9t7HePMmIRJS.jpg"
     }
   ],
   "crew": [
@@ -454,14 +454,7 @@
       "job": "Sound Re-Recording Mixer",
       "department": "Sound",
       "profile_path": "/tq1cbZWf6DhUYAA3dNkeFEtgmQx.jpg"
-    },
-    {
-      "id": 6002768,
-      "name": "Archie Griffiths",
-      "job": "Assistant Director",
-      "department": "Directing",
-      "profile_path": null
     }
   ],
-  "fetched_at": "2026-11-23T17:01:39.137Z"
+  "fetched_at": "2026-11-30T17:59:31.119Z"
 }

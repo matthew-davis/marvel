@@ -25,7 +25,7 @@
       "name": "Hailee Steinfeld",
       "character": "Gwen Stacy (voice)",
       "order": 1,
-      "profile_path": "/fItdOWdrHNRGGRRD9NFQWtO5L1t.jpg"
+      "profile_path": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
     },
     {
       "id": 25072,
@@ -170,13 +170,6 @@
       "profile_path": "/texxoBV4naFHyuSii6jyxlfuEvK.jpg"
     },
     {
-      "id": 107446,
-      "name": "Phil Lord",
-      "job": "Producer",
-      "department": "Production",
-      "profile_path": "/2MagibFHZxky3FmMubyABUnf4lw.jpg"
-    },
-    {
       "id": 7626,
       "name": "Avi Arad",
       "job": "Producer",
@@ -189,6 +182,13 @@
       "job": "Producer",
       "department": "Production",
       "profile_path": "/dr2yCgYtmNmO5vzjk9KNbjTpbzO.jpg"
+    },
+    {
+      "id": 107446,
+      "name": "Phil Lord",
+      "job": "Producer",
+      "department": "Production",
+      "profile_path": "/2MagibFHZxky3FmMubyABUnf4lw.jpg"
     },
     {
       "id": 582922,
@@ -205,18 +205,18 @@
       "profile_path": "/dr2yCgYtmNmO5vzjk9KNbjTpbzO.jpg"
     },
     {
-      "id": 107446,
-      "name": "Phil Lord",
-      "job": "Writer",
-      "department": "Writing",
-      "profile_path": "/2MagibFHZxky3FmMubyABUnf4lw.jpg"
-    },
-    {
       "id": 57264,
       "name": "David Callaham",
       "job": "Writer",
       "department": "Writing",
       "profile_path": "/mbppbv25p2o2W6FAtPbFNSUeGLj.jpg"
+    },
+    {
+      "id": 107446,
+      "name": "Phil Lord",
+      "job": "Writer",
+      "department": "Writing",
+      "profile_path": "/2MagibFHZxky3FmMubyABUnf4lw.jpg"
     },
     {
       "id": 936670,
@@ -436,5 +436,5 @@
       "profile_path": null
     }
   ],
-  "fetched_at": "2026-11-23T17:01:39.328Z"
+  "fetched_at": "2026-11-30T17:59:31.355Z"
 }
