@@ -17,14 +17,14 @@
       "name": "Pedro Pascal",
       "character": "Reed Richards / Mister Fantastic",
       "order": 0,
-      "profile_path": "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+      "profile_path": "/cuhkTL3MezjArl80MnYl6QJQ4PQ.jpg"
     },
     {
       "id": 556356,
       "name": "Vanessa Kirby",
       "character": "Sue Storm / Invisible Woman",
       "order": 1,
-      "profile_path": "/5fbvIkZ02RdcXfZHUUk4cQ9kILK.jpg"
+      "profile_path": "/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
     },
     {
       "id": 21042,
@@ -5186,7 +5186,14 @@
       "job": "VFX Artist",
       "department": "Visual Effects",
       "profile_path": null
+    },
+    {
+      "id": 1914642,
+      "name": "Joshua Methven",
+      "job": "VFX Artist",
+      "department": "Visual Effects",
+      "profile_path": null
     }
   ],
-  "fetched_at": "2026-11-30T17:59:31.000Z"
+  "fetched_at": "2026-12-07T18:05:17.006Z"
 }

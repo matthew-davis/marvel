@@ -3,9 +3,9 @@
   "title": "Avengers: Doomsday",
   "year": 2026,
   "release_date": "2026-12-16",
-  "poster_path": "/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
+  "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
   "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-  "runtime": 151,
+  "runtime": 152,
   "genres": [
     "Science Fiction",
     "Action",
@@ -38,7 +38,7 @@
       "name": "Pedro Pascal",
       "character": "Reed Richards / Mister Fantastic",
       "order": 3,
-      "profile_path": "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+      "profile_path": "/cuhkTL3MezjArl80MnYl6QJQ4PQ.jpg"
     },
     {
       "id": 22226,
@@ -66,7 +66,7 @@
       "name": "Vanessa Kirby",
       "character": "Sue Storm / Invisible Woman",
       "order": 7,
-      "profile_path": "/5fbvIkZ02RdcXfZHUUk4cQ9kILK.jpg"
+      "profile_path": "/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
     },
     {
       "id": 21042,
@@ -87,7 +87,7 @@
       "name": "Channing Tatum",
       "character": "Gambit",
       "order": 10,
-      "profile_path": "/a6RUGyodDsJLzb0ypXnrks2ol1G.jpg"
+      "profile_path": "/4TpgnS6l8YUXSne9Av9nda6mjxY.jpg"
     },
     {
       "id": 1489211,
@@ -129,7 +129,7 @@
       "name": "Sebastian Stan",
       "character": "Bucky Barnes / Winter Soldier",
       "order": 16,
-      "profile_path": "/v20RLWst39klatsqUgSrwHxhwee.jpg"
+      "profile_path": "/mLqE91qUnE8fbfMvsXD7BcWJKNK.jpg"
     },
     {
       "id": 35029,
@@ -202,18 +202,18 @@
       "profile_path": "/doqFBHNbNhoLF9RX9SYPqwu1mvd.jpg"
     },
     {
+      "id": 130640,
+      "name": "Hailee Steinfeld",
+      "character": "Kate Bishop",
+      "order": 27,
+      "profile_path": "/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
+    },
+    {
       "id": 87265,
       "name": "Tenoch Huerta Mejía",
       "character": "Namor",
-      "order": 27,
-      "profile_path": "/5qoAmQpcPCjf4Pd6aTZOeINGYzk.jpg"
-    },
-    {
-      "id": 992386,
-      "name": "Alex Livinalli",
-      "character": "Attuma",
       "order": 28,
-      "profile_path": "/kcPcUfbPMiuNfY3Ox48lXc50NHS.jpg"
+      "profile_path": "/cgHc2IeZ5ifsAhTKW4Rddh2EP9h.jpg"
     },
     {
       "id": 2213811,
@@ -223,60 +223,67 @@
       "profile_path": "/z0kAf1LBESLPj4zUaXSngKH7cwg.jpg"
     },
     {
+      "id": 992386,
+      "name": "Alex Livinalli",
+      "character": "Attuma",
+      "order": 30,
+      "profile_path": "/kcPcUfbPMiuNfY3Ox48lXc50NHS.jpg"
+    },
+    {
       "id": 1327,
       "name": "Ian McKellen",
       "character": "Magneto",
-      "order": 30,
+      "order": 31,
       "profile_path": "/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg"
     },
     {
       "id": 2387,
       "name": "Patrick Stewart",
       "character": "Professor Charles Xavier",
-      "order": 31,
+      "order": 32,
       "profile_path": "/3yExCGqCMfSOVVHdEYTJhXaTtFZ.jpg"
     },
     {
       "id": 3503959,
       "name": "Wesley Holloway",
-      "character": "",
-      "order": 32,
+      "character": "James Rogers",
+      "order": 33,
       "profile_path": "/3PcwUCcn7B3PKgwDhJwzYiiVAUX.jpg"
     },
     {
       "id": 3613218,
       "name": "India Rose Hemsworth",
       "character": "Gorr's Daughter",
-      "order": 33,
+      "order": 34,
       "profile_path": null
     },
     {
       "id": 3844059,
       "name": "Matilda Firth",
       "character": "",
-      "order": 34,
+      "order": 35,
       "profile_path": "/jmNWhQKAWy0uzGus4BpbKkQjWZ9.jpg"
     },
     {
       "id": 7152,
       "name": "Sandra Hüller",
       "character": "",
-      "order": 35,
-      "profile_path": "/gDiFGzVbpjFU44QJGKsEVk8WuVw.jpg"
-    },
-    {
-      "id": 130640,
-      "name": "Hailee Steinfeld",
-      "character": "Kate Bishop",
       "order": 36,
-      "profile_path": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
+      "profile_path": "/gDiFGzVbpjFU44QJGKsEVk8WuVw.jpg"
     },
     {
       "id": 6701785,
       "name": "Pacino Khan",
-      "character": "",
+      "character": "James Rogers",
       "order": 37,
-      "profile_path": "/89pYMLdCDKJv51N9t7HePMmIRJS.jpg"
+      "profile_path": "/rdTKrJUCBDqr3sj1FGKxX7vMAF0.jpg"
+    },
+    {
+      "id": 887,
+      "name": "Owen Wilson",
+      "character": "Mobius",
+      "order": 38,
+      "profile_path": "/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg"
     }
   ],
   "crew": [
@@ -299,7 +306,7 @@
       "name": "Joe Russo",
       "job": "Director",
       "department": "Directing",
-      "profile_path": "/o0OXjFzL10jCy89iAs7UzzSbyoK.jpg"
+      "profile_path": "/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg"
     },
     {
       "id": 5552,
@@ -320,7 +327,7 @@
       "name": "Anthony Russo",
       "job": "Director",
       "department": "Directing",
-      "profile_path": "/xbINBnWn28YygYWUJ1aSAw0xPRv.jpg"
+      "profile_path": "/adZKicRealrYLH3iuXclnqUqX1O.jpg"
     },
     {
       "id": 18866,
@@ -454,7 +461,14 @@
       "job": "Sound Re-Recording Mixer",
       "department": "Sound",
       "profile_path": "/tq1cbZWf6DhUYAA3dNkeFEtgmQx.jpg"
+    },
+    {
+      "id": 7200,
+      "name": "Lauren Shuler Donner",
+      "job": "Producer",
+      "department": "Production",
+      "profile_path": "/a0oY5BiS6ubJv3Mxh83XH8S4fH7.jpg"
     }
   ],
-  "fetched_at": "2026-11-30T17:59:31.119Z"
+  "fetched_at": "2026-12-07T18:05:17.100Z"
 }

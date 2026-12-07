@@ -1,0 +1,306 @@
+{
+  "id": 1003598,
+  "title": "Avengers: Secret Wars",
+  "year": 2027,
+  "release_date": "2027-12-15",
+  "poster_path": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+  "overview": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga.",
+  "runtime": 0,
+  "genres": [
+    "Science Fiction",
+    "Action",
+    "Adventure"
+  ],
+  "cast": [
+    {
+      "id": 3223,
+      "name": "Robert Downey Jr.",
+      "character": "Victor von Doom  / Doctor Doom",
+      "order": 0,
+      "profile_path": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
+    },
+    {
+      "id": 1253360,
+      "name": "Pedro Pascal",
+      "character": "Reed Richards / Mister Fantastic",
+      "order": 1,
+      "profile_path": "/cuhkTL3MezjArl80MnYl6QJQ4PQ.jpg"
+    },
+    {
+      "id": 556356,
+      "name": "Vanessa Kirby",
+      "character": "Sue Storm / Invisible Woman",
+      "order": 2,
+      "profile_path": "/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
+    },
+    {
+      "id": 21042,
+      "name": "Ebon Moss-Bachrach",
+      "character": "Ben Grimm / The Thing",
+      "order": 3,
+      "profile_path": "/xD8GVNayMpiTZxLfahy2DseYcQq.jpg"
+    },
+    {
+      "id": 1597365,
+      "name": "Joseph Quinn",
+      "character": "Johnny Storm / Human Torch",
+      "order": 4,
+      "profile_path": "/zshhuioZaH8S5ZKdMcojzWi1ntl.jpg"
+    },
+    {
+      "id": 60898,
+      "name": "Sebastian Stan",
+      "character": "Bucky Barnes / Winter Soldier",
+      "order": 5,
+      "profile_path": "/mLqE91qUnE8fbfMvsXD7BcWJKNK.jpg"
+    },
+    {
+      "id": 1373737,
+      "name": "Florence Pugh",
+      "character": "Yelena Belova",
+      "order": 6,
+      "profile_path": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+    },
+    {
+      "id": 35029,
+      "name": "David Harbour",
+      "character": "Alexei Shostakov",
+      "order": 7,
+      "profile_path": "/qMFtMWlYVtFVyBoBhX5IoA5sN5a.jpg"
+    },
+    {
+      "id": 986808,
+      "name": "Wyatt Russell",
+      "character": "John Walker",
+      "order": 8,
+      "profile_path": "/zIldBzXdBWskPZB7x35G2hYEVDo.jpg"
+    },
+    {
+      "id": 1408809,
+      "name": "Hannah John-Kamen",
+      "character": "Ava Starr",
+      "order": 9,
+      "profile_path": "/2fqNQQW3B7upH4rBubhxXkIIoGk.jpg"
+    },
+    {
+      "id": 15886,
+      "name": "Julia Louis-Dreyfus",
+      "character": "Valentina Allegra de Fontaine",
+      "order": 10,
+      "profile_path": "/iEfHQNrVbVFesDPjdySom9nqsFg.jpg"
+    },
+    {
+      "id": 53650,
+      "name": "Anthony Mackie",
+      "character": "Sam Wilson / Captain America",
+      "order": 11,
+      "profile_path": "/vecvTm7SimizluJkyIwBxeLbvRm.jpg"
+    },
+    {
+      "id": 1590797,
+      "name": "Sadie Sink",
+      "character": "Jean Grey",
+      "order": 12,
+      "profile_path": "/k7rP0YqnZfOy2UUDHfAsretHBnk.jpg"
+    },
+    {
+      "id": 74568,
+      "name": "Chris Hemsworth",
+      "character": "Thor",
+      "order": 13,
+      "profile_path": "/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
+    },
+    {
+      "id": 103,
+      "name": "Mark Ruffalo",
+      "character": "Bruce Banner / Hulk",
+      "order": 14,
+      "profile_path": "/iYzEb3Aaz294F9QwXjqwNfXjLiG.jpg"
+    },
+    {
+      "id": 1083010,
+      "name": "Letitia Wright",
+      "character": "Shuri",
+      "order": 15,
+      "profile_path": "/f7PevpEeBqwzACPhoZ8K3ktrKvE.jpg"
+    },
+    {
+      "id": 16828,
+      "name": "Chris Evans",
+      "character": "Steve Rogers",
+      "order": 16,
+      "profile_path": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg"
+    },
+    {
+      "id": 1590759,
+      "name": "Noah Jupe",
+      "character": "",
+      "order": 17,
+      "profile_path": "/xbswZN0SHgeCbyo5GQ0xfZKH3vs.jpg"
+    }
+  ],
+  "crew": [
+    {
+      "id": 10850,
+      "name": "Kevin Feige",
+      "job": "Producer",
+      "department": "Production",
+      "profile_path": "/cQJJ24S5gAIC21ewye4Zu1oJsIi.jpg"
+    },
+    {
+      "id": 57027,
+      "name": "Louis D'Esposito",
+      "job": "Executive Producer",
+      "department": "Production",
+      "profile_path": "/ewtzT2ZMIX2DNyGUUkHLn36fjgF.jpg"
+    },
+    {
+      "id": 7232,
+      "name": "Sarah Halley Finn",
+      "job": "Casting",
+      "department": "Production",
+      "profile_path": "/66jHgjBqbjkjWwZEPbAs6k6yMGb.jpg"
+    },
+    {
+      "id": 19271,
+      "name": "Anthony Russo",
+      "job": "Director",
+      "department": "Directing",
+      "profile_path": "/adZKicRealrYLH3iuXclnqUqX1O.jpg"
+    },
+    {
+      "id": 5552,
+      "name": "Stephen McFeely",
+      "job": "Writer",
+      "department": "Writing",
+      "profile_path": "/hkn9D5L8TguJUmv8fXy5sHyMEtq.jpg"
+    },
+    {
+      "id": 19272,
+      "name": "Joe Russo",
+      "job": "Director",
+      "department": "Directing",
+      "profile_path": "/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg"
+    },
+    {
+      "id": 19271,
+      "name": "Anthony Russo",
+      "job": "Producer",
+      "department": "Production",
+      "profile_path": "/adZKicRealrYLH3iuXclnqUqX1O.jpg"
+    },
+    {
+      "id": 19272,
+      "name": "Joe Russo",
+      "job": "Producer",
+      "department": "Production",
+      "profile_path": "/mgfu3w09c3NlG3KQtluw6kwC6ri.jpg"
+    },
+    {
+      "id": 37,
+      "name": "Alan Silvestri",
+      "job": "Original Music Composer",
+      "department": "Sound",
+      "profile_path": "/feUZ0Oc1MGJJbUronBbkHTmJzgy.jpg"
+    },
+    {
+      "id": 18866,
+      "name": "Jack Kirby",
+      "job": "Characters",
+      "department": "Writing",
+      "profile_path": "/kgqgjPD0yzObJ5n3qj4fBuhw3IJ.jpg"
+    },
+    {
+      "id": 7624,
+      "name": "Stan Lee",
+      "job": "Characters",
+      "department": "Writing",
+      "profile_path": "/kKeyWoFtTqOPsbmwylNHmuB3En9.jpg"
+    },
+    {
+      "id": 24192,
+      "name": "Dave Jordan",
+      "job": "Music Supervisor",
+      "department": "Sound",
+      "profile_path": "/btzUgkKCllxClxIgLhmhZ1qaPw.jpg"
+    },
+    {
+      "id": 35176,
+      "name": "Jeffrey Ford",
+      "job": "Editor",
+      "department": "Editing",
+      "profile_path": "/fJePTuHsOeT8z4D6LFZlSMkDEqF.jpg"
+    },
+    {
+      "id": 2476524,
+      "name": "Mark Bagley",
+      "job": "Characters",
+      "department": "Writing",
+      "profile_path": "/mnNrePOYxYo3Gb1buPXYH2D1tLo.jpg"
+    },
+    {
+      "id": 3451807,
+      "name": "Paul Jenkins",
+      "job": "Characters",
+      "department": "Writing",
+      "profile_path": "/zaUhTAc2eLvG6atXKDFm2B0qa39.jpg"
+    },
+    {
+      "id": 18996,
+      "name": "Joe Simon",
+      "job": "Characters",
+      "department": "Writing",
+      "profile_path": "/vpKAE3AMzsV0HG3M8LHaLziwf09.jpg"
+    },
+    {
+      "id": 1381997,
+      "name": "Kurt Busiek",
+      "job": "Characters",
+      "department": "Writing",
+      "profile_path": "/mGFZGjAhldndCBSKNxMRKWFS7HL.jpg"
+    },
+    {
+      "id": 5416544,
+      "name": "Jae Lee",
+      "job": "Characters",
+      "department": "Writing",
+      "profile_path": "/qrONLeDMrB14Kgqucs8dL5B8ppG.jpg"
+    },
+    {
+      "id": 1154553,
+      "name": "Jonathan Schwartz",
+      "job": "Producer",
+      "department": "Production",
+      "profile_path": "/vyp240KypKNXPbimx3vgUsJvYTj.jpg"
+    },
+    {
+      "id": 1355525,
+      "name": "Matthew Schmidt",
+      "job": "Editor",
+      "department": "Editing",
+      "profile_path": null
+    },
+    {
+      "id": 1246890,
+      "name": "Chris McKenna",
+      "job": "Writer",
+      "department": "Writing",
+      "profile_path": "/2yzbdhnpLdJg8NIh4SWqy6wGbZV.jpg"
+    },
+    {
+      "id": 1350918,
+      "name": "Erik Sommers",
+      "job": "Writer",
+      "department": "Writing",
+      "profile_path": "/fvg1OA7xdYu7z44HdY5IA9lSqYl.jpg"
+    },
+    {
+      "id": 2094567,
+      "name": "Michael Waldron",
+      "job": "Writer",
+      "department": "Writing",
+      "profile_path": "/qkvvUM56eHF2FqQvlsXjN6VLwCS.jpg"
+    }
+  ],
+  "fetched_at": "2026-12-07T18:05:17.372Z"
+}

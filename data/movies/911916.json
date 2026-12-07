@@ -2,10 +2,10 @@
   "id": 911916,
   "title": "Spider-Man: Beyond the Spider-Verse",
   "year": 2027,
-  "release_date": "2027-06-16",
-  "poster_path": "/9KAe39xqyZnv9J4W3DRGdQqX82h.jpg",
-  "overview": "Hunted by Miguel O'Hara's Spider Society and betrayed by his friends, Miles finds himself in the darkest corners of the Spider-Verse in search of a way home. Knowing that his family has been not only fractured but endangered by his calling, it's a race against the clock for Miles to travel across the wildest reaches of time and space to fight for and reunite everything he holds most dear.",
-  "runtime": 0,
+  "release_date": "2026-06-18",
+  "poster_path": "/vhmHrWUrUKoctCwXhYTJzLGy0t9.jpg",
+  "overview": "Hunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake, Miles has to find his way home and fight to change a future he refuses to believe is already written.",
+  "runtime": 160,
   "genres": [
     "Animation",
     "Action",
@@ -21,60 +21,60 @@
       "profile_path": "/ovUKfVOwJ7CadEHaG3NDsfA5xRq.jpg"
     },
     {
-      "id": 130640,
-      "name": "Hailee Steinfeld",
-      "character": "Gwen Stacy (voice)",
+      "id": 1664716,
+      "name": "Jharrel Jerome",
+      "character": "Miles G. Morales (voice)",
       "order": 1,
-      "profile_path": "/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
+      "profile_path": "/zH840Fv86TixTLVZKzPZJJacphd.jpg"
+    },
+    {
+      "id": 226366,
+      "name": "Brian Tyree Henry",
+      "character": "Jeff Morales (voice)",
+      "order": 2,
+      "profile_path": "/2MsJh0bpyzwvOUnXOltHp3j85Pb.jpg"
     },
     {
       "id": 25072,
       "name": "Oscar Isaac",
       "character": "Miguel O'Hara (voice)",
-      "order": 2,
+      "order": 3,
       "profile_path": "/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
+    },
+    {
+      "id": 130640,
+      "name": "Hailee Steinfeld",
+      "character": "Gwen Stacy (voice)",
+      "order": 4,
+      "profile_path": "/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
+    },
+    {
+      "id": 141610,
+      "name": "Luna Lauren Vélez",
+      "character": "Rio Morales (voice)",
+      "order": 5,
+      "profile_path": "/sMCBQuPULvbTg7NN5qKGtbqIori.jpg"
+    },
+    {
+      "id": 932967,
+      "name": "Mahershala Ali",
+      "character": "Uncle Aaron (voice)",
+      "order": 6,
+      "profile_path": "/9ZmSejm5lnUVY5IJ1iNx2QEjnHb.jpg"
     },
     {
       "id": 17881,
       "name": "Jason Schwartzman",
       "character": "Spot (voice)",
-      "order": 3,
+      "order": 7,
       "profile_path": "/gCjMdmW1DiPAClHVl4zHEIffIsE.jpg"
     },
     {
       "id": 543505,
       "name": "Jake Johnson",
       "character": "Peter B. Parker (voice)",
-      "order": 4,
-      "profile_path": "/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
-    },
-    {
-      "id": 1455336,
-      "name": "Issa Rae",
-      "character": "Jessica Drew (voice)",
-      "order": 5,
-      "profile_path": "/uFjimuDgBv8kckApr19t8DykxPH.jpg"
-    },
-    {
-      "id": 226366,
-      "name": "Brian Tyree Henry",
-      "character": "Jeff Morales (voice)",
-      "order": 6,
-      "profile_path": "/2MsJh0bpyzwvOUnXOltHp3j85Pb.jpg"
-    },
-    {
-      "id": 141610,
-      "name": "Luna Lauren Vélez",
-      "character": "Rio Morales (voice)",
-      "order": 7,
-      "profile_path": "/98BvmTJCZHx0jPv0oNcv04Jkmfb.jpg"
-    },
-    {
-      "id": 206919,
-      "name": "Daniel Kaluuya",
-      "character": "Hobie Brown (voice)",
       "order": 8,
-      "profile_path": "/jj2kZqJobjom36wlhlYhc38nTwN.jpg"
+      "profile_path": "/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
     },
     {
       "id": 2963,
@@ -84,11 +84,11 @@
       "profile_path": "/y1RtezurZYveYkVNRht7CwEgSYY.jpg"
     },
     {
-      "id": 933558,
-      "name": "John Mulaney",
-      "character": "Spider-Ham (voice)",
+      "id": 1455336,
+      "name": "Issa Rae",
+      "character": "Jessica Drew (voice)",
       "order": 10,
-      "profile_path": "/i3dGv3WoIONVLSlOpW4NIaT8Fs2.jpg"
+      "profile_path": "/uFjimuDgBv8kckApr19t8DykxPH.jpg"
     },
     {
       "id": 1109702,
@@ -98,67 +98,67 @@
       "profile_path": "/t3eNrzRKy3wTVCUiEp002UXbjxX.jpg"
     },
     {
+      "id": 933558,
+      "name": "John Mulaney",
+      "character": "Spider-Ham (voice)",
+      "order": 12,
+      "profile_path": "/i3dGv3WoIONVLSlOpW4NIaT8Fs2.jpg"
+    },
+    {
+      "id": 206919,
+      "name": "Daniel Kaluuya",
+      "character": "Hobie Brown (voice)",
+      "order": 13,
+      "profile_path": "/jj2kZqJobjom36wlhlYhc38nTwN.jpg"
+    },
+    {
       "id": 1443708,
       "name": "Kimiko Glenn",
       "character": "Peni Parker (voice)",
-      "order": 12,
+      "order": 14,
       "profile_path": "/6QnVIyHKbzx0ZsUr3BmIwnZxujL.jpg"
+    },
+    {
+      "id": 23626,
+      "name": "Liev Schreiber",
+      "character": "Wilson Fisk (voice)",
+      "order": 15,
+      "profile_path": "/26G7QjSb5ZazgWb9XB2X6SwcILQ.jpg"
     },
     {
       "id": 561869,
       "name": "Amandla Stenberg",
       "character": "Margo Kess (voice)",
-      "order": 13,
+      "order": 16,
       "profile_path": "/r6aPdJnGV2ZZkg6G55WOCicR39f.jpg"
-    },
-    {
-      "id": 932967,
-      "name": "Mahershala Ali",
-      "character": "Uncle Aaron (voice)",
-      "order": 14,
-      "profile_path": "/9ZmSejm5lnUVY5IJ1iNx2QEjnHb.jpg"
-    },
-    {
-      "id": 1664716,
-      "name": "Jharrel Jerome",
-      "character": "Miles G. Morales (voice)",
-      "order": 15,
-      "profile_path": "/zH840Fv86TixTLVZKzPZJJacphd.jpg"
     },
     {
       "id": 1260481,
       "name": "Greta Lee",
       "character": "LYLA (voice)",
-      "order": 16,
+      "order": 17,
       "profile_path": "/6SydTis4XUcovlwIGskT59JowLX.jpg"
     },
     {
       "id": 62861,
       "name": "Andy Samberg",
       "character": "Ben Reilly (voice)",
-      "order": 17,
+      "order": 18,
       "profile_path": "/jMXU5oG3i93SH1yhkpbBGskFiJl.jpg"
     },
     {
       "id": 74242,
       "name": "Shea Whigham",
       "character": "George Stacy (voice)",
-      "order": 18,
+      "order": 19,
       "profile_path": "/d3caK3l4UfbnzOxv95wLoFLZzMO.jpg"
     },
     {
       "id": 1962692,
       "name": "Marvin Jones III",
       "character": "Tombstone (voice)",
-      "order": 19,
-      "profile_path": "/nS4X8TP3idFsxDdV9UqTRbz585g.jpg"
-    },
-    {
-      "id": 23626,
-      "name": "Liev Schreiber",
-      "character": "Wilson Fisk (voice)",
       "order": 20,
-      "profile_path": "/26G7QjSb5ZazgWb9XB2X6SwcILQ.jpg"
+      "profile_path": "/nS4X8TP3idFsxDdV9UqTRbz585g.jpg"
     }
   ],
   "crew": [
@@ -168,6 +168,13 @@
       "job": "Producer",
       "department": "Production",
       "profile_path": "/texxoBV4naFHyuSii6jyxlfuEvK.jpg"
+    },
+    {
+      "id": 107446,
+      "name": "Phil Lord",
+      "job": "Producer",
+      "department": "Production",
+      "profile_path": "/2MagibFHZxky3FmMubyABUnf4lw.jpg"
     },
     {
       "id": 7626,
@@ -184,13 +191,6 @@
       "profile_path": "/dr2yCgYtmNmO5vzjk9KNbjTpbzO.jpg"
     },
     {
-      "id": 107446,
-      "name": "Phil Lord",
-      "job": "Producer",
-      "department": "Production",
-      "profile_path": "/2MagibFHZxky3FmMubyABUnf4lw.jpg"
-    },
-    {
       "id": 582922,
       "name": "Daniel Pemberton",
       "job": "Original Music Composer",
@@ -205,18 +205,18 @@
       "profile_path": "/dr2yCgYtmNmO5vzjk9KNbjTpbzO.jpg"
     },
     {
-      "id": 57264,
-      "name": "David Callaham",
-      "job": "Writer",
-      "department": "Writing",
-      "profile_path": "/mbppbv25p2o2W6FAtPbFNSUeGLj.jpg"
-    },
-    {
       "id": 107446,
       "name": "Phil Lord",
       "job": "Writer",
       "department": "Writing",
       "profile_path": "/2MagibFHZxky3FmMubyABUnf4lw.jpg"
+    },
+    {
+      "id": 57264,
+      "name": "David Callaham",
+      "job": "Writer",
+      "department": "Writing",
+      "profile_path": "/mbppbv25p2o2W6FAtPbFNSUeGLj.jpg"
     },
     {
       "id": 936670,
@@ -359,13 +359,6 @@
       "profile_path": null
     },
     {
-      "id": 1382000,
-      "name": "Brian Michael Bendis",
-      "job": "Executive Producer",
-      "department": "Production",
-      "profile_path": "/hPafqzHFJ69Pc1rGq7oXGylcfUV.jpg"
-    },
-    {
       "id": 2358524,
       "name": "Sarah D. Cole",
       "job": "Editor",
@@ -378,41 +371,6 @@
       "job": "Visual Development",
       "department": "Visual Effects",
       "profile_path": null
-    },
-    {
-      "id": 151007,
-      "name": "Peter Ramsey",
-      "job": "Executive Producer",
-      "department": "Production",
-      "profile_path": "/eAL9QdCEYyxiMP9cl9lQddg8zEa.jpg"
-    },
-    {
-      "id": 59918,
-      "name": "Rodney Rothman",
-      "job": "Producer",
-      "department": "Production",
-      "profile_path": "/75yKuJr1wL8qesEDYL2IHK67BEx.jpg"
-    },
-    {
-      "id": 89596,
-      "name": "Joaquim Dos Santos",
-      "job": "Executive Producer",
-      "department": "Production",
-      "profile_path": "/w45GPb3cW6TqPw4FxB5Hc6zzAwx.jpg"
-    },
-    {
-      "id": 2451598,
-      "name": "Kemp Powers",
-      "job": "Executive Producer",
-      "department": "Production",
-      "profile_path": "/oE4TcENMQw25t4UTAjrnl0m4JyH.jpg"
-    },
-    {
-      "id": 3544025,
-      "name": "Adam Rosenberg",
-      "job": "Producer",
-      "department": "Production",
-      "profile_path": "/8xat2G5Z2IvdnZPMqc8vau6F1am.jpg"
     },
     {
       "id": 2085351,
@@ -434,7 +392,28 @@
       "job": "Visual Effects",
       "department": "Visual Effects",
       "profile_path": null
+    },
+    {
+      "id": 936670,
+      "name": "Bob Persichetti",
+      "job": "Executive Producer",
+      "department": "Production",
+      "profile_path": "/jmpNVUvvhJB2X2eOSKpveFnetM8.jpg"
+    },
+    {
+      "id": 1046497,
+      "name": "Justin K. Thompson",
+      "job": "Executive Producer",
+      "department": "Production",
+      "profile_path": "/mRMi8Q2fmlfbDYkE7A63gzFtGsZ.jpg"
+    },
+    {
+      "id": 2143809,
+      "name": "Nikki Baida",
+      "job": "Executive Producer",
+      "department": "Production",
+      "profile_path": null
     }
   ],
-  "fetched_at": "2026-11-30T17:59:31.355Z"
+  "fetched_at": "2026-12-07T18:05:17.462Z"
 }
